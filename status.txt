@@ -6,10 +6,10 @@
 👨‍💻 Developer             : Hasan Ahmed
 ⚙️ Engine                : IPTV Premium Auto Engine v7.4
 📊 Run Status            : 🟢 SUCCESS
-🆔 Run ID                : 20261130-200444
-⏱️ Runtime               : 97.09s
-🕐 Finished              : 30 Nov 2026, 08:06 PM BDT
-⏭️ Next Update           : 30 Nov 2026, 08:27 PM BDT
+🆔 Run ID                : 20261202-034009
+⏱️ Runtime               : 100.06s
+🕐 Finished              : 02 Dec 2026, 03:41 AM BDT
+⏭️ Next Update           : 02 Dec 2026, 04:27 AM BDT
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 🎯 EXACT CHANNEL WHITELIST
@@ -28,8 +28,8 @@
 📚 Sources configured    : 26
 🟢 Working              : 25
 🔴 Failed               : 1
-📥 Records collected    : 67,368
-♻️ Unique candidates    : 15,738
+📥 Records collected    : 66,932
+♻️ Unique candidates    : 15,629
 🎯 Record limit         : 100,000
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -45,25 +45,25 @@
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 📦 Combined candidates  : 0
 🎯 Exact-name matches   : 0
-♻️ Duplicates removed   : 147,133
+♻️ Duplicates removed   : 146,399
 📌 Manual links added   : 0
-📂 Existing found       : 120
+📂 Existing found       : 121
 📂 Existing kept        : 0
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 🧪 HEALTH CHECK
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-🔍 Checked              : 643
-🟢 Live                 : 273
-🔴 Dead                 : 370
+🔍 Checked              : 646
+🟢 Live                 : 239
+🔴 Dead                 : 407
 📌 Check limit          : 12,000
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 📺 FINAL PLAYLIST
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-🟢 Live streams         : 121
-📺 Channels             : 121
-🗂️ Categories           : 31
+🟢 Live streams         : 114
+📺 Channels             : 114
+🗂️ Categories           : 33
 🌍 Countries            : 3
 🗣️ Languages            : 3
 📡 Max streams/channel  : 1
@@ -84,7 +84,7 @@
 📦 Repository           : iptv-auto-playlist
 🌿 Branch              : main
 📄 Playlist             : playlist.m3u
-🟢 Published            : YES
+🟢 Published            : NO
 
 ╔══════════════════════════════════════════════════════════╗
 ║        ✅ SCRAPE & PUBLISH COMPLETED                    ║
