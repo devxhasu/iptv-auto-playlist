@@ -6,10 +6,10 @@
 👨‍💻 Developer             : Hasan Ahmed
 ⚙️ Engine                : IPTV Premium Auto Engine v7.4
 📊 Run Status            : 🟢 SUCCESS
-🆔 Run ID                : 20261203-084617
-⏱️ Runtime               : 99.17s
-🕐 Finished              : 03 Dec 2026, 08:47 AM BDT
-⏭️ Next Update           : 03 Dec 2026, 09:27 AM BDT
+🆔 Run ID                : 20261204-103746
+⏱️ Runtime               : 97.04s
+🕐 Finished              : 04 Dec 2026, 10:39 AM BDT
+⏭️ Next Update           : 04 Dec 2026, 11:27 AM BDT
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 🎯 EXACT CHANNEL WHITELIST
@@ -28,8 +28,8 @@
 📚 Sources configured    : 26
 🟢 Working              : 25
 🔴 Failed               : 1
-📥 Records collected    : 66,028
-♻️ Unique candidates    : 15,493
+📥 Records collected    : 66,161
+♻️ Unique candidates    : 15,514
 🎯 Record limit         : 100,000
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -45,27 +45,27 @@
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 📦 Combined candidates  : 0
 🎯 Exact-name matches   : 0
-♻️ Duplicates removed   : 144,817
+♻️ Duplicates removed   : 145,033
 📌 Manual links added   : 0
-📂 Existing found       : 114
+📂 Existing found       : 118
 📂 Existing kept        : 0
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 🧪 HEALTH CHECK
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-🔍 Checked              : 638
-🟢 Live                 : 252
-🔴 Dead                 : 386
+🔍 Checked              : 646
+🟢 Live                 : 244
+🔴 Dead                 : 402
 📌 Check limit          : 12,000
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 📺 FINAL PLAYLIST
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-🟢 Live streams         : 118
-📺 Channels             : 118
-🗂️ Categories           : 32
-🌍 Countries            : 0
-🗣️ Languages            : 0
+🟢 Live streams         : 116
+📺 Channels             : 116
+🗂️ Categories           : 30
+🌍 Countries            : 3
+🗣️ Languages            : 3
 📡 Max streams/channel  : 1
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -84,7 +84,7 @@
 📦 Repository           : iptv-auto-playlist
 🌿 Branch              : main
 📄 Playlist             : playlist.m3u
-🟢 Published            : YES
+🟢 Published            : NO
 
 ╔══════════════════════════════════════════════════════════╗
 ║        ✅ SCRAPE & PUBLISH COMPLETED                    ║
