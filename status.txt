@@ -6,10 +6,10 @@
 👨‍💻 Developer             : Hasan Ahmed
 ⚙️ Engine                : IPTV Premium Auto Engine v7.4
 📊 Run Status            : 🟢 SUCCESS
-🆔 Run ID                : 20261204-103746
-⏱️ Runtime               : 101.26s
-🕐 Finished              : 04 Dec 2026, 10:39 AM BDT
-⏭️ Next Update           : 04 Dec 2026, 11:27 AM BDT
+🆔 Run ID                : 20261205-181946
+⏱️ Runtime               : 99.65s
+🕐 Finished              : 05 Dec 2026, 06:21 PM BDT
+⏭️ Next Update           : 05 Dec 2026, 06:27 PM BDT
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 🎯 EXACT CHANNEL WHITELIST
@@ -28,8 +28,8 @@
 📚 Sources configured    : 26
 🟢 Working              : 25
 🔴 Failed               : 1
-📥 Records collected    : 66,161
-♻️ Unique candidates    : 15,514
+📥 Records collected    : 66,264
+♻️ Unique candidates    : 15,531
 🎯 Record limit         : 100,000
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -45,25 +45,25 @@
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 📦 Combined candidates  : 0
 🎯 Exact-name matches   : 0
-♻️ Duplicates removed   : 145,033
+♻️ Duplicates removed   : 145,192
 📌 Manual links added   : 0
-📂 Existing found       : 118
+📂 Existing found       : 116
 📂 Existing kept        : 0
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 🧪 HEALTH CHECK
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 🔍 Checked              : 646
-🟢 Live                 : 244
-🔴 Dead                 : 402
+🟢 Live                 : 243
+🔴 Dead                 : 403
 📌 Check limit          : 12,000
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 📺 FINAL PLAYLIST
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-🟢 Live streams         : 116
-📺 Channels             : 116
-🗂️ Categories           : 30
+🟢 Live streams         : 115
+📺 Channels             : 115
+🗂️ Categories           : 31
 🌍 Countries            : 3
 🗣️ Languages            : 3
 📡 Max streams/channel  : 1
@@ -84,7 +84,7 @@
 📦 Repository           : iptv-auto-playlist
 🌿 Branch              : main
 📄 Playlist             : playlist.m3u
-🟢 Published            : YES
+🟢 Published            : NO
 
 ╔══════════════════════════════════════════════════════════╗
 ║        ✅ SCRAPE & PUBLISH COMPLETED                    ║
