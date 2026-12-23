@@ -6,10 +6,10 @@
 👨‍💻 Developer             : Hasan Ahmed
 ⚙️ Engine                : IPTV Premium Auto Engine v7.4
 📊 Run Status            : 🟢 SUCCESS
-🆔 Run ID                : 20261222-163331
-⏱️ Runtime               : 96.88s
-🕐 Finished              : 22 Dec 2026, 04:35 PM BDT
-⏭️ Next Update           : 22 Dec 2026, 05:27 PM BDT
+🆔 Run ID                : 20261223-163341
+⏱️ Runtime               : 93.35s
+🕐 Finished              : 23 Dec 2026, 04:35 PM BDT
+⏭️ Next Update           : 23 Dec 2026, 05:27 PM BDT
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 🎯 EXACT CHANNEL WHITELIST
@@ -28,8 +28,8 @@
 📚 Sources configured    : 26
 🟢 Working              : 25
 🔴 Failed               : 1
-📥 Records collected    : 66,859
-♻️ Unique candidates    : 15,697
+📥 Records collected    : 66,324
+♻️ Unique candidates    : 15,592
 🎯 Record limit         : 100,000
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -45,7 +45,7 @@
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 📦 Combined candidates  : 0
 🎯 Exact-name matches   : 0
-♻️ Duplicates removed   : 145,737
+♻️ Duplicates removed   : 144,873
 📌 Manual links added   : 0
 📂 Existing found       : 122
 📂 Existing kept        : 0
@@ -53,16 +53,16 @@
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 🧪 HEALTH CHECK
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-🔍 Checked              : 632
-🟢 Live                 : 193
-🔴 Dead                 : 439
+🔍 Checked              : 630
+🟢 Live                 : 198
+🔴 Dead                 : 432
 📌 Check limit          : 12,000
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 📺 FINAL PLAYLIST
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-🟢 Live streams         : 122
-📺 Channels             : 122
+🟢 Live streams         : 117
+📺 Channels             : 117
 🗂️ Categories           : 36
 🌍 Countries            : 3
 🗣️ Languages            : 2
@@ -84,7 +84,7 @@
 📦 Repository           : iptv-auto-playlist
 🌿 Branch              : main
 📄 Playlist             : playlist.m3u
-🟢 Published            : YES
+🟢 Published            : NO
 
 ╔══════════════════════════════════════════════════════════╗
 ║        ✅ SCRAPE & PUBLISH COMPLETED                    ║
