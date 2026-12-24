@@ -1,5 +1,5 @@
-Total live: 117
-Channels: 117
-Categories: 36
+Total live: 115
+Channels: 115
+Categories: 35
 Countries: 3
 Languages: 2
