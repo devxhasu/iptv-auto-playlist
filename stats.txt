@@ -2,4 +2,4 @@ Total live: 116
 Channels: 116
 Categories: 35
 Countries: 3
-Languages: 2
+Languages: 3
